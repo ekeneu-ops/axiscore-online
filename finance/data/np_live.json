@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-02T19:05Z",
+ "asof": "2026-12-02T19:08Z",
  "ap": {
   "net": 320950.45,
   "credits": 0.0,
@@ -58,17 +58,17 @@
    "payable_total": 36037.71,
    "parked_count": 31
   },
-  "asof": "2026-12-02T19:05Z",
+  "asof": "2026-12-02T19:08Z",
   "moved_pct": 0.0
  },
  "held": {
   "net": 402674.09,
   "order_count": 10845,
   "settlement_net": 25824.83,
-  "settlement_balance": 26467.74,
-  "settlement_available": 25592.98,
+  "settlement_balance": 27672.83,
+  "settlement_available": 26798.07,
   "settlement_groups_open": 3,
-  "groups_snapshot": "2026-12-02T17:06Z",
+  "groups_snapshot": "2026-12-02T19:06Z",
   "deferred_net": 376849.26,
   "settlement_orders": 879,
   "deferred_orders": 9966,
@@ -83,7 +83,7 @@
   "fev_through": "2026-12-02T17:59Z",
   "deferred_snapshot": "2026-12-02T17:06Z",
   "last_settlement_end": "2026-12-01",
-  "asof": "2026-12-02T19:05Z",
+  "asof": "2026-12-02T19:08Z",
   "moved_pct": 0.0
  },
  "fba": {
@@ -100,7 +100,7 @@
    "mirror": 51
   },
   "stock_asof": "2026-12-02T12:45Z",
-  "asof": "2026-12-02T19:05Z"
+  "asof": "2026-12-02T19:08Z"
  },
  "amex": {
   "owed": 7852.01,
@@ -113,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-02T19:05Z"
+  "asof": "2026-12-02T19:08Z"
  },
  "card_in_transit": {
   "amount": 625.79,
@@ -124,14 +124,14 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-02",
-  "asof": "2026-12-02T19:05Z"
+  "asof": "2026-12-02T19:08Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-02T19:05Z"
+  "asof": "2026-12-02T19:08Z"
  },
  "unbilled": {
   "cost": 139595.09,
@@ -139,7 +139,7 @@
   "oldest_days": 149,
   "no_cost_orders": 66,
   "no_cost_revenue": 27570.38,
-  "committed": 83538.91,
+  "committed": 83526.29,
   "committed_orders": 1290,
   "revenue": 200423.22,
   "by_rollup": {
@@ -160,7 +160,7 @@
     }
    }
   },
-  "asof": "2026-12-02T19:05Z"
+  "asof": "2026-12-02T19:08Z"
  },
  "gaps": {
   "disbursement": {
