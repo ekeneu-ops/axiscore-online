@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T10:07Z",
+ "asof": "2026-12-03T10:09Z",
  "ap": {
   "net": 336632.88,
   "credits": 0.0,
@@ -58,33 +58,33 @@
    "payable_total": 36037.71,
    "parked_count": 31
   },
-  "asof": "2026-12-03T10:07Z",
+  "asof": "2026-12-03T10:09Z",
   "moved_pct": -0.03
  },
  "held": {
-  "net": 407997.85,
-  "order_count": 10522,
+  "net": 407618.31,
+  "order_count": 10501,
   "settlement_net": 7346.82,
   "settlement_balance": 8385.11,
   "settlement_available": 7514.3,
   "settlement_groups_open": 3,
   "groups_snapshot": "2026-12-03T10:06Z",
-  "deferred_net": 400651.03,
+  "deferred_net": 400271.49,
   "settlement_orders": 316,
-  "deferred_orders": 10206,
+  "deferred_orders": 10185,
   "deferred_oldest_days": 31,
   "walk": {
    "released": 7350.77,
    "postsettle": 134.7,
    "refunds": -132.7,
    "account_events": -5.95,
-   "deferred": 400651.03
+   "deferred": 400271.49
   },
   "fev_through": "2026-12-03T09:56Z",
-  "deferred_snapshot": "2026-12-03T09:06Z",
+  "deferred_snapshot": "2026-12-03T10:06Z",
   "last_settlement_end": "2026-12-03",
-  "asof": "2026-12-03T10:07Z",
-  "moved_pct": 0.9
+  "asof": "2026-12-03T10:09Z",
+  "moved_pct": 0.81
  },
  "fba": {
   "value": 1282.48,
@@ -100,7 +100,7 @@
    "mirror": 51
   },
   "stock_asof": "2026-12-03T04:45Z",
-  "asof": "2026-12-03T10:07Z"
+  "asof": "2026-12-03T10:09Z"
  },
  "amex": {
   "owed": 7904.27,
@@ -113,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-03T10:07Z"
+  "asof": "2026-12-03T10:09Z"
  },
  "card_in_transit": {
   "amount": 280.4,
@@ -124,14 +124,14 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-03",
-  "asof": "2026-12-03T10:07Z"
+  "asof": "2026-12-03T10:09Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-03T10:07Z"
+  "asof": "2026-12-03T10:09Z"
  },
  "unbilled": {
   "cost": 156521.37,
@@ -160,7 +160,7 @@
     }
    }
   },
-  "asof": "2026-12-03T10:07Z"
+  "asof": "2026-12-03T10:09Z"
  },
  "gaps": {
   "disbursement": {
