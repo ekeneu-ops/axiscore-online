@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T16:10Z",
+ "asof": "2026-12-03T16:32Z",
  "ap": {
   "net": 336632.88,
   "credits": 0.0,
@@ -58,7 +58,7 @@
    "payable_total": 36037.71,
    "parked_count": 31
   },
-  "asof": "2026-12-03T16:10Z",
+  "asof": "2026-12-03T16:32Z",
   "moved_pct": 0.0
  },
  "held": {
@@ -83,8 +83,8 @@
   "fev_through": "2026-12-03T15:58Z",
   "deferred_snapshot": "2026-12-03T16:06Z",
   "last_settlement_end": "2026-12-03",
-  "asof": "2026-12-03T16:10Z",
-  "moved_pct": 0.57
+  "asof": "2026-12-03T16:32Z",
+  "moved_pct": 0.0
  },
  "fba": {
   "value": 1286.16,
@@ -100,7 +100,7 @@
    "mirror": 51
   },
   "stock_asof": "2026-12-03T12:46Z",
-  "asof": "2026-12-03T16:10Z"
+  "asof": "2026-12-03T16:32Z"
  },
  "amex": {
   "owed": 7852.33,
@@ -113,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-03T16:10Z"
+  "asof": "2026-12-03T16:32Z"
  },
  "card_in_transit": {
   "amount": 280.4,
@@ -124,43 +124,43 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-03",
-  "asof": "2026-12-03T16:10Z"
+  "asof": "2026-12-03T16:32Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-03T16:10Z"
+  "asof": "2026-12-03T16:32Z"
  },
  "unbilled": {
-  "cost": 157950.47,
-  "orders": 4669,
+  "cost": 158312.82,
+  "orders": 4674,
   "oldest_days": 150,
   "no_cost_orders": 66,
   "no_cost_revenue": 27570.38,
-  "committed": 79948.73,
-  "committed_orders": 1144,
-  "revenue": 231882.34,
+  "committed": 81371.95,
+  "committed_orders": 1190,
+  "revenue": 232382.98,
   "by_rollup": {
    "ISG": {
     "count": 249,
     "total": 29919.87
    },
    "SPR": {
-    "count": 4420,
-    "total": 128030.6
+    "count": 4425,
+    "total": 128392.95
    },
    "_held": {
     "SPR": {
-     "cost": 71947.0,
+     "cost": 71744.42,
      "docs": 1469,
      "pool": 71947.92,
-     "orders": 2998
+     "orders": 2997
     }
    }
   },
-  "asof": "2026-12-03T16:10Z"
+  "asof": "2026-12-03T16:32Z"
  },
  "gaps": {
   "disbursement": {
