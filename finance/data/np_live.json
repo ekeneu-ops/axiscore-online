@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T15:08Z",
+ "asof": "2026-12-04T15:24Z",
  "ap": {
   "net": 264279.12,
   "credits": 0.0,
@@ -15,12 +15,12 @@
     "total": 3840.53
    },
    "PAY": {
-    "count": 3447,
-    "total": 257537.14
+    "count": 3446,
+    "total": 256961.52
    },
    "REVIEW": {
-    "count": 7,
-    "total": 1310.93
+    "count": 8,
+    "total": 1886.55
    },
    "UNSCORED": {
     "count": 393,
@@ -58,33 +58,33 @@
    "payable_total": 36037.71,
    "parked_count": 31
   },
-  "asof": "2026-12-04T15:08Z",
+  "asof": "2026-12-04T15:24Z",
   "moved_pct": 0.0
  },
  "held": {
-  "net": 453975.37,
-  "order_count": 11609,
+  "net": 455480.25,
+  "order_count": 11690,
   "settlement_net": 31041.15,
   "settlement_balance": 32350.07,
   "settlement_available": 31479.26,
   "settlement_groups_open": 3,
   "groups_snapshot": "2026-12-04T15:06Z",
-  "deferred_net": 422934.22,
+  "deferred_net": 424439.1,
   "settlement_orders": 995,
-  "deferred_orders": 10614,
+  "deferred_orders": 10695,
   "deferred_oldest_days": 31,
   "walk": {
    "released": 32142.38,
    "postsettle": 192.22,
    "refunds": -1085.97,
    "account_events": -207.48,
-   "deferred": 422934.22
+   "deferred": 424439.1
   },
   "fev_through": "2026-12-04T13:54Z",
-  "deferred_snapshot": "2026-12-04T14:06Z",
+  "deferred_snapshot": "2026-12-04T15:06Z",
   "last_settlement_end": "2026-12-03",
-  "asof": "2026-12-04T15:08Z",
-  "moved_pct": 0.0
+  "asof": "2026-12-04T15:24Z",
+  "moved_pct": 0.33
  },
  "fba": {
   "value": 1175.54,
@@ -100,7 +100,7 @@
    "mirror": 51
   },
   "stock_asof": "2026-12-04T12:45Z",
-  "asof": "2026-12-04T15:08Z"
+  "asof": "2026-12-04T15:24Z"
  },
  "amex": {
   "owed": 8355.0,
@@ -113,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-04T15:08Z"
+  "asof": "2026-12-04T15:24Z"
  },
  "card_in_transit": {
   "amount": 234.0,
@@ -124,14 +124,14 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-04",
-  "asof": "2026-12-04T15:08Z"
+  "asof": "2026-12-04T15:24Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-04T15:08Z"
+  "asof": "2026-12-04T15:24Z"
  },
  "unbilled": {
   "cost": 178704.42,
@@ -139,8 +139,8 @@
   "oldest_days": 142,
   "no_cost_orders": 66,
   "no_cost_revenue": 27570.38,
-  "committed": 66135.8,
-  "committed_orders": 1043,
+  "committed": 66462.72,
+  "committed_orders": 1073,
   "revenue": 264017.45,
   "by_rollup": {
    "ISG": {
@@ -153,14 +153,14 @@
    },
    "_held": {
     "SPR": {
-     "cost": 72201.56,
+     "cost": 72201.38,
      "docs": 1496,
      "pool": 72207.76,
      "orders": 2942
     }
    }
   },
-  "asof": "2026-12-04T15:08Z"
+  "asof": "2026-12-04T15:24Z"
  },
  "gaps": {
   "disbursement": {
