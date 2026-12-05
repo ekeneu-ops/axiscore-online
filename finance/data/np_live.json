@@ -1,10 +1,10 @@
 {
- "asof": "2026-12-05T15:23Z",
+ "asof": "2026-12-05T15:42Z",
  "ap": {
-  "net": 266240.03,
+  "net": 266620.14,
   "credits": 0.0,
   "credit_count": 11,
-  "net_after_credits": 266240.03,
+  "net_after_credits": 266620.14,
   "buckets": {
    "SETTLED": {
     "count": 76,
@@ -14,17 +14,13 @@
     "count": 7,
     "total": 3840.53
    },
-   "WAIT": {
-    "count": 1,
-    "total": 30.46
-   },
    "PAY": {
-    "count": 1869,
-    "total": 240153.32
+    "count": 3671,
+    "total": 258610.82
    },
    "REVIEW": {
-    "count": 1809,
-    "total": 20804.57
+    "count": 11,
+    "total": 2757.64
    },
    "UNSCORED": {
     "count": 407,
@@ -45,8 +41,8 @@
     "total": 36037.71
    },
    "ORS": {
-    "count": 2,
-    "total": 163.08
+    "count": 5,
+    "total": 543.19
    },
    "ESS": {
     "count": 7,
@@ -62,8 +58,8 @@
    "payable_total": 36037.71,
    "parked_count": 31
   },
-  "asof": "2026-12-05T15:23Z",
-  "moved_pct": -0.14
+  "asof": "2026-12-05T15:42Z",
+  "moved_pct": 0.14
  },
  "held": {
   "net": 492607.02,
@@ -87,8 +83,8 @@
   "fev_through": "2026-12-05T13:58Z",
   "deferred_snapshot": "2026-12-05T15:06Z",
   "last_settlement_end": "2026-12-03",
-  "asof": "2026-12-05T15:23Z",
-  "moved_pct": 0.39
+  "asof": "2026-12-05T15:42Z",
+  "moved_pct": 0.0
  },
  "fba": {
   "value": 1111.69,
@@ -104,7 +100,7 @@
    "mirror": 51
   },
   "stock_asof": "2026-12-05T12:45Z",
-  "asof": "2026-12-05T15:23Z"
+  "asof": "2026-12-05T15:42Z"
  },
  "amex": {
   "owed": 9545.93,
@@ -117,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-05T15:23Z"
+  "asof": "2026-12-05T15:42Z"
  },
  "card_in_transit": {
   "amount": 0.0,
@@ -128,28 +124,28 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-05",
-  "asof": "2026-12-05T15:23Z"
+  "asof": "2026-12-05T15:42Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-05T15:23Z"
+  "asof": "2026-12-05T15:42Z"
  },
  "unbilled": {
-  "cost": 193737.31,
-  "orders": 6171,
+  "cost": 193456.87,
+  "orders": 6169,
   "oldest_days": 143,
   "no_cost_orders": 57,
   "no_cost_revenue": 26183.31,
-  "committed": 115339.32,
-  "committed_orders": 831,
-  "revenue": 288676.47,
+  "committed": 115379.06,
+  "committed_orders": 837,
+  "revenue": 288271.05,
   "by_rollup": {
    "ISG": {
-    "count": 240,
-    "total": 25716.96
+    "count": 238,
+    "total": 25436.52
    },
    "SPR": {
     "count": 5931,
@@ -164,7 +160,7 @@
     }
    }
   },
-  "asof": "2026-12-05T15:23Z"
+  "asof": "2026-12-05T15:42Z"
  },
  "gaps": {
   "disbursement": {
