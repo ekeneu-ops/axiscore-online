@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07T22:05Z",
+ "asof": "2026-12-07T22:08Z",
  "ap": {
   "net": 312108.83,
   "credits": 0.0,
@@ -58,17 +58,17 @@
    "payable_total": 36037.71,
    "parked_count": 31
   },
-  "asof": "2026-12-07T22:05Z",
+  "asof": "2026-12-07T22:08Z",
   "moved_pct": 0.0
  },
  "held": {
   "net": 492826.51,
   "order_count": 12822,
   "settlement_net": 72236.81,
-  "settlement_balance": 0.0,
-  "settlement_available": 0.0,
-  "settlement_groups_open": 1,
-  "groups_snapshot": "2026-12-07T21:06Z",
+  "settlement_balance": 1574.04,
+  "settlement_available": 311.68,
+  "settlement_groups_open": 3,
+  "groups_snapshot": "2026-12-07T22:06Z",
   "deferred_net": 420589.7,
   "settlement_orders": 2379,
   "deferred_orders": 10443,
@@ -83,7 +83,7 @@
   "fev_through": "2026-12-07T21:56Z",
   "deferred_snapshot": "2026-12-07T21:06Z",
   "last_settlement_end": "2026-12-03",
-  "asof": "2026-12-07T22:05Z",
+  "asof": "2026-12-07T22:08Z",
   "moved_pct": 0.15
  },
  "fba": {
@@ -100,7 +100,7 @@
    "mirror": 51
   },
   "stock_asof": "2026-12-07T20:49Z",
-  "asof": "2026-12-07T22:05Z"
+  "asof": "2026-12-07T22:08Z"
  },
  "amex": {
   "owed": 13065.99,
@@ -113,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-07T22:05Z"
+  "asof": "2026-12-07T22:08Z"
  },
  "card_in_transit": {
   "amount": 0.0,
@@ -124,14 +124,14 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-05",
-  "asof": "2026-12-07T22:05Z"
+  "asof": "2026-12-07T22:08Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-07T22:05Z"
+  "asof": "2026-12-07T22:08Z"
  },
  "unbilled": {
   "cost": 151311.57,
@@ -160,13 +160,13 @@
     }
    }
   },
-  "asof": "2026-12-07T22:05Z"
+  "asof": "2026-12-07T22:08Z"
  },
  "gaps": {
   "disbursement": {
-   "in_transit": 0.0,
-   "in_transit_count": 0,
-   "oldest_days": null,
+   "in_transit": 72769.98,
+   "in_transit_count": 2,
+   "oldest_days": 0,
    "unlanded": 0.0,
    "unlanded_count": 0
   },
