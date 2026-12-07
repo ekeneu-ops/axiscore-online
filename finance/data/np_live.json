@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07T16:42Z",
+ "asof": "2026-12-07T17:05Z",
  "ap": {
   "net": 311677.42,
   "credits": 0.0,
@@ -58,7 +58,7 @@
    "payable_total": 36037.71,
    "parked_count": 31
   },
-  "asof": "2026-12-07T16:42Z",
+  "asof": "2026-12-07T17:05Z",
   "moved_pct": 0.0
  },
  "held": {
@@ -83,24 +83,24 @@
   "fev_through": "2026-12-07T15:58Z",
   "deferred_snapshot": "2026-12-07T16:07Z",
   "last_settlement_end": "2026-12-03",
-  "asof": "2026-12-07T16:42Z",
+  "asof": "2026-12-07T17:05Z",
   "moved_pct": 0.0
  },
  "fba": {
-  "value": 1046.55,
-  "qty": 146.0,
+  "value": 1027.29,
+  "qty": 145.0,
   "items": 14,
-  "retail": 1765.96,
+  "retail": 1736.17,
   "no_cost_items": 7,
   "no_cost_units": 8.0,
   "erp_default_units": 0,
-  "dash_value": 2402.91,
+  "dash_value": 2383.65,
   "stock_src": {
    "spapi": 1734,
    "mirror": 51
   },
   "stock_asof": "2026-12-07T12:45Z",
-  "asof": "2026-12-07T16:42Z"
+  "asof": "2026-12-07T17:05Z"
  },
  "amex": {
   "owed": 9671.07,
@@ -113,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-07T16:42Z"
+  "asof": "2026-12-07T17:05Z"
  },
  "card_in_transit": {
   "amount": 0.0,
@@ -124,28 +124,28 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-05",
-  "asof": "2026-12-07T16:42Z"
+  "asof": "2026-12-07T17:05Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-07T16:42Z"
+  "asof": "2026-12-07T17:05Z"
  },
  "unbilled": {
-  "cost": 150184.28,
-  "orders": 4188,
+  "cost": 150262.98,
+  "orders": 4190,
   "oldest_days": 145,
   "no_cost_orders": 56,
   "no_cost_revenue": 22452.95,
-  "committed": 134249.15,
-  "committed_orders": 1864,
-  "revenue": 218278.75,
+  "committed": 135208.9,
+  "committed_orders": 1884,
+  "revenue": 218385.89,
   "by_rollup": {
    "ISG": {
-    "count": 215,
-    "total": 23062.97
+    "count": 217,
+    "total": 23141.67
    },
    "SPR": {
     "count": 3973,
@@ -160,7 +160,7 @@
     }
    }
   },
-  "asof": "2026-12-07T16:42Z"
+  "asof": "2026-12-07T17:05Z"
  },
  "gaps": {
   "disbursement": {
