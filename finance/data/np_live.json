@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08T16:42Z",
+ "asof": "2026-12-08T17:05Z",
  "ap": {
   "net": 323931.03,
   "credits": 0.0,
@@ -58,7 +58,7 @@
    "payable_total": 42233.29,
    "parked_count": 31
   },
-  "asof": "2026-12-08T16:42Z",
+  "asof": "2026-12-08T17:05Z",
   "moved_pct": 0.0
  },
  "held": {
@@ -83,7 +83,7 @@
   "fev_through": "2026-12-08T15:57Z",
   "deferred_snapshot": "2026-12-08T16:06Z",
   "last_settlement_end": "2026-12-07",
-  "asof": "2026-12-08T16:42Z",
+  "asof": "2026-12-08T17:05Z",
   "moved_pct": 0.0
  },
  "fba": {
@@ -100,7 +100,7 @@
    "mirror": 51
   },
   "stock_asof": "2026-12-08T12:45Z",
-  "asof": "2026-12-08T16:42Z"
+  "asof": "2026-12-08T17:05Z"
  },
  "amex": {
   "owed": 15676.76,
@@ -113,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-08T16:42Z"
+  "asof": "2026-12-08T17:05Z"
  },
  "card_in_transit": {
   "amount": 0.0,
@@ -124,43 +124,43 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-05",
-  "asof": "2026-12-08T16:42Z"
+  "asof": "2026-12-08T17:05Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-08T16:42Z"
+  "asof": "2026-12-08T17:05Z"
  },
  "unbilled": {
-  "cost": 171144.26,
-  "orders": 4883,
+  "cost": 174073.03,
+  "orders": 4985,
   "oldest_days": 146,
   "no_cost_orders": 56,
   "no_cost_revenue": 22452.95,
-  "committed": 128821.51,
-  "committed_orders": 1406,
-  "revenue": 250236.94,
+  "committed": 127407.21,
+  "committed_orders": 1317,
+  "revenue": 254502.45,
   "by_rollup": {
    "ISG": {
-    "count": 245,
-    "total": 25573.4
+    "count": 248,
+    "total": 26004.22
    },
    "SPR": {
-    "count": 4638,
-    "total": 145570.86
+    "count": 4737,
+    "total": 148068.81
    },
    "_held": {
     "SPR": {
-     "cost": 73026.28,
+     "cost": 73012.34,
      "docs": 1566,
      "pool": 73029.85,
-     "orders": 3570
+     "orders": 3581
     }
    }
   },
-  "asof": "2026-12-08T16:42Z"
+  "asof": "2026-12-08T17:05Z"
  },
  "gaps": {
   "disbursement": {
