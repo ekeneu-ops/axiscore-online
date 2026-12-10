@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10T20:43Z",
+ "asof": "2026-12-10T21:06Z",
  "ap": {
   "net": 273151.19,
   "credits": 0.0,
@@ -14,17 +14,13 @@
     "count": 7,
     "total": 3840.53
    },
-   "WAIT": {
-    "count": 1,
-    "total": 30.46
-   },
    "PAY": {
-    "count": 2219,
-    "total": 241765.87
+    "count": 2134,
+    "total": 240407.74
    },
    "REVIEW": {
-    "count": 1904,
-    "total": 25216.27
+    "count": 1990,
+    "total": 26604.86
    },
    "UNSCORED": {
     "count": 468,
@@ -62,8 +58,8 @@
    "payable_total": 42233.29,
    "parked_count": 31
   },
-  "asof": "2026-12-10T20:43Z",
-  "moved_pct": -0.14
+  "asof": "2026-12-10T21:06Z",
+  "moved_pct": 0.0
  },
  "held": {
   "net": 495046.22,
@@ -87,8 +83,8 @@
   "fev_through": "2026-12-10T19:58Z",
   "deferred_snapshot": "2026-12-10T20:06Z",
   "last_settlement_end": "2026-12-09",
-  "asof": "2026-12-10T20:43Z",
-  "moved_pct": -0.05
+  "asof": "2026-12-10T21:06Z",
+  "moved_pct": 0.0
  },
  "fba": {
   "value": 997.02,
@@ -103,8 +99,8 @@
    "spapi": 1735,
    "mirror": 51
   },
-  "stock_asof": "2026-12-10T12:45Z",
-  "asof": "2026-12-10T20:43Z"
+  "stock_asof": "2026-12-10T20:48Z",
+  "asof": "2026-12-10T21:06Z"
  },
  "amex": {
   "owed": 15104.04,
@@ -117,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-10T20:43Z"
+  "asof": "2026-12-10T21:06Z"
  },
  "card_in_transit": {
   "amount": 2023.29,
@@ -128,14 +124,14 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-10",
-  "asof": "2026-12-10T20:43Z"
+  "asof": "2026-12-10T21:06Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-10T20:43Z"
+  "asof": "2026-12-10T21:06Z"
  },
  "unbilled": {
   "cost": 227067.5,
@@ -143,8 +139,8 @@
   "oldest_days": 148,
   "no_cost_orders": 55,
   "no_cost_revenue": 22323.95,
-  "committed": 128612.96,
-  "committed_orders": 1067,
+  "committed": 129738.6,
+  "committed_orders": 1088,
   "revenue": 334488.25,
   "by_rollup": {
    "ISG": {
@@ -164,7 +160,7 @@
     }
    }
   },
-  "asof": "2026-12-10T20:43Z"
+  "asof": "2026-12-10T21:06Z"
  },
  "gaps": {
   "disbursement": {
