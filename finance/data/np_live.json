@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-10T09:30Z",
+ "asof": "2026-12-10T09:44Z",
  "ap": {
   "net": 348388.88,
   "credits": 0.0,
@@ -15,16 +15,16 @@
     "total": 3840.53
    },
    "PAY": {
-    "count": 6179,
-    "total": 335532.86
+    "count": 6180,
+    "total": 335565.89
    },
    "REVIEW": {
-    "count": 106,
-    "total": 6387.37
+    "count": 107,
+    "total": 6497.29
    },
    "UNSCORED": {
-    "count": 472,
-    "total": 2628.12
+    "count": 470,
+    "total": 2485.17
    },
    "PARKED": {
     "count": 31,
@@ -58,7 +58,7 @@
    "payable_total": 42233.29,
    "parked_count": 31
   },
-  "asof": "2026-12-10T09:30Z",
+  "asof": "2026-12-10T09:44Z",
   "moved_pct": 0.0
  },
  "held": {
@@ -83,8 +83,8 @@
   "fev_through": "2026-12-10T07:58Z",
   "deferred_snapshot": "2026-12-10T09:06Z",
   "last_settlement_end": "2026-12-09",
-  "asof": "2026-12-10T09:30Z",
-  "moved_pct": -0.39
+  "asof": "2026-12-10T09:44Z",
+  "moved_pct": 0.0
  },
  "fba": {
   "value": 997.02,
@@ -100,7 +100,7 @@
    "mirror": 51
   },
   "stock_asof": "2026-12-10T04:45Z",
-  "asof": "2026-12-10T09:30Z"
+  "asof": "2026-12-10T09:44Z"
  },
  "amex": {
   "owed": 15104.0,
@@ -113,7 +113,7 @@
    "n": 0,
    "since": null
   },
-  "asof": "2026-12-10T09:30Z"
+  "asof": "2026-12-10T09:44Z"
  },
  "card_in_transit": {
   "amount": 2023.29,
@@ -124,43 +124,43 @@
   "stale_amount": 0.0,
   "stale_oldest_days": null,
   "deposits_through": "2026-12-10",
-  "asof": "2026-12-10T09:30Z"
+  "asof": "2026-12-10T09:44Z"
  },
  "plaid_health": [],
  "ar_pending": {
   "amount": 0.0,
   "orders": 0,
   "oldest_days": null,
-  "asof": "2026-12-10T09:30Z"
+  "asof": "2026-12-10T09:44Z"
  },
  "unbilled": {
-  "cost": 224876.8,
-  "orders": 6796,
+  "cost": 224882.44,
+  "orders": 6797,
   "oldest_days": 148,
   "no_cost_orders": 55,
   "no_cost_revenue": 22323.95,
   "committed": 106907.59,
   "committed_orders": 560,
-  "revenue": 331119.23,
+  "revenue": 331127.59,
   "by_rollup": {
    "ISG": {
     "count": 283,
     "total": 33220.98
    },
    "SPR": {
-    "count": 6513,
-    "total": 191655.82
+    "count": 6514,
+    "total": 191661.46
    },
    "_held": {
     "SPR": {
-     "cost": 72561.04,
-     "docs": 1571,
-     "pool": 72571.04,
-     "orders": 3308
+     "cost": 72423.08,
+     "docs": 1569,
+     "pool": 72428.09,
+     "orders": 3305
     }
    }
   },
-  "asof": "2026-12-10T09:30Z"
+  "asof": "2026-12-10T09:44Z"
  },
  "gaps": {
   "disbursement": {
