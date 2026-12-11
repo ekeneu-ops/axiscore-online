@@ -19,16 +19,13 @@ name: spine-freshness-watchdog
 
 on:
   schedule:
-    # Hourly and offset off :00. This is now the RECOVERY FLOOR, not just an alarm: if
-    # spine-np-live's own schedule gets throttled (measured: ~half of hourly triggers
-    # dropped), this job notices and re-dispatches it. Offset because :00 is the most
-    # contended slot and therefore the most likely to be dropped.
+    # Hourly and offset off :00 (the most contended slot). It no longer re-dispatches
+    # anything: spine-np-live is retired (see the feeds list).
     - cron: "37 * * * *"
   workflow_dispatch: {}
 
 permissions:
   contents: read
-  actions: write   # to re-dispatch a stalled publisher (self-heal)
 
 jobs:
   watch:
@@ -57,31 +54,18 @@ jobs:
                       continue
               return None
 
-          nl  = load('finance/data/np_live.json')
           npj = load('finance/data/net_position.json')
           ap  = load('finance/ap/data.json')
-
-          # TWO THRESHOLDS, deliberately different jobs:
-          #   REFRESH (1h) - routine pacemaking. spine-np-live's own */20 schedule is
-          #     unreliable on this repo (GitHub fired it a mean 2.01h apart at hourly, and
-          #     not once in the 1.5h after we raised it to */20, while OTHER workflows in
-          #     the same repo kept firing normally). So this job does not merely WATCH the
-          #     feed, it PACES it: past an hour old, kick the publisher. Not an alert -
-          #     a top-up is business as usual.
-          #   ALERT (4h) - something is actually wrong. The publisher has had multiple
-          #     chances (its own cron, chained runs, and our hourly kick) and still has not
-          #     produced a fresh value, so a human should look.
-          # Keeping these separate is what makes the alert meaningful: if refresh and alert
-          # shared one threshold, every routine top-up would page someone and the signal
-          # would be trained away - which is how the original 14-day outage stayed invisible.
-          REFRESH_H = 1
 
           # (feed, timestamp, budget_hours, cadence-for-humans)
           # Budgets ~3x cadence: tolerate GitHub's best-effort scheduler, still catch a
           # genuinely dead feed the same morning rather than the next day.
           feeds = [
-              ('np_live.ap   (hourly AP)',    ((nl.get('ap')   or {}).get('asof') or nl.get('asof')),  4, 'every 20 min'),
-              ('np_live.held (hourly held)',  ((nl.get('held') or {}).get('asof') or nl.get('asof')),  4, 'every 20 min'),
+              # np_live rows RETIRED 2026-12-11: the app computes and serves those numbers
+              # (mission-control finance 0217: mc-spine-np-live ECS schedule -> ap.np_live_feed
+              # -> /api/np/live). This repo's spine-np-live is disabled; it ran the same
+              # 8KB statement a second time and its timed-out runs left 10-18 min queries
+              # piling up on the warehouse, which slowed the whole app.
               ('net_position.plaid (cash)',   (npj.get('plaid') or {}).get('fetched_at'),             10, 'every 4h'),
               ('ap/data.json (heavy AP)',     ap.get('generated'),                                     9, '5x daily'),
           ]
@@ -98,49 +82,16 @@ jobs:
                   st = 'ok'
               rows.append('%-28s %-6s age=%-7s budget=%sh  (%s)' % (name, st, age, budget, cadence))
 
-          # Carried-forward sections are a live upstream fault even while the file looks new.
-          for k in ('ap', 'held'):
-              sec = nl.get(k) or {}
-              if sec.get('carried_forward'):
-                  bad.append('np_live.%s: CARRIED FORWARD (%s)' % (k, sec.get('carried_reason', 'upstream fault')))
-
           print('\n'.join(rows))
-          # Tell the shell which publisher to kick. np_live is the one that has proved
-          # droppable, and it is the only feed this job can re-dispatch cheaply.
-          # Pace on the REFRESH threshold, not the alert one.
-          nl_ages = []
-          for k in ('ap', 'held'):
-              d_ = parse(((nl.get(k) or {}).get('asof')) or nl.get('asof'))
-              if d_ is not None:
-                  nl_ages.append((now - d_).total_seconds() / 3600)
-          nl_oldest = max(nl_ages) if nl_ages else None
-          needs_refresh = (nl_oldest is None) or (nl_oldest > REFRESH_H)
-          if needs_refresh:
-              print('\nnp_live oldest section %s h > refresh threshold %sh -> kicking spine-np-live'
-                    % ('unknown' if nl_oldest is None else round(nl_oldest, 2), REFRESH_H))
-          with open(os.environ['GITHUB_ENV'], 'a') as fh:
-              fh.write('NP_LIVE_STALE=%s\n' % ('1' if needs_refresh else '0'))
           if bad:
               print('::error::Stale or faulted finance feed(s):')
               for b in bad: print('  - ' + b)
-              print('Publishers: spine-np-live (*/20 + chained), spine-net-position-refresh (4h), spine-ap-refresh (5x daily).')
+              print('Publishers: spine-net-position-refresh (4h), spine-ap-refresh (5x daily).')
               with open(os.environ['GITHUB_ENV'], 'a') as fh:
                   fh.write('FEEDS_BAD=1\n')
           else:
               print('\nAll published feeds within budget.')
           PY
-
-      # PACEMAKER. This is the reliable driver of the hourly cadence, not a last resort:
-      # spine-np-live's own high-frequency cron is dropped by GitHub on this repo, so we
-      # kick it from a low-frequency slot that demonstrably fires. Cheap (~70s, ~1.2KB) and
-      # idempotent - the publisher commits only when the content actually changed.
-      - name: Kick spine-np-live if the feed is over an hour old
-        if: env.NP_LIVE_STALE == '1'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          echo "Refreshing np_live (over the 1h refresh threshold)"
-          gh workflow run spine-np-live.yml --ref main || echo "dispatch failed (will retry next hour)"
 
       # Fail LAST, after remediation, so the run still notifies. Auto-recovery must never
       # silence the alert: if this job is going red every hour, the primary schedule is
@@ -149,5 +100,4 @@ jobs:
         if: env.FEEDS_BAD == '1'
         run: |
           echo "A feed was out of budget this run (see the check step above)."
-          echo "If np_live was the cause it has just been re-dispatched; this failure is the alert, not the outage."
           exit 1
