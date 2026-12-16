@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15T11:06:38Z",
- "prior_run": "2026-12-14T11:06:46Z",
+ "generated": "2026-12-16T11:05:34Z",
+ "prior_run": "2026-12-15T11:06:38Z",
  "overall": "ALERT",
  "stale_feeds": [
   "NP live hourly (AP + held)"
@@ -9,7 +9,7 @@
   {
    "feed": "spapi orders+items+fev",
    "cadence": "2-hourly",
-   "last": "2026-12-15T10:01:31.182304+00:00",
+   "last": "2026-12-16T10:01:32.403828+00:00",
    "age_h": 1.1,
    "status": "PASS",
    "detail": ""
@@ -17,7 +17,7 @@
   {
    "feed": "spapi settlements",
    "cadence": "daily 08:00Z",
-   "last": "2026-12-15T08:00:39.470867+00:00",
+   "last": "2026-12-16T08:00:44.395972+00:00",
    "age_h": 3.1,
    "status": "PASS",
    "detail": ""
@@ -25,7 +25,7 @@
   {
    "feed": "spapi deferred (nightly)",
    "cadence": "nightly 07:00Z",
-   "last": "2026-12-15T10:06:09.88665+00:00",
+   "last": "2026-12-16T10:06:13.006447+00:00",
    "age_h": 1.0,
    "status": "PASS",
    "detail": ""
@@ -33,7 +33,7 @@
   {
    "feed": "AP refresh (data.json)",
    "cadence": "5x daily 02/08/14/20/23Z",
-   "last": "2026-12-15T08:10Z",
+   "last": "2026-12-16T08:09Z",
    "age_h": 2.9,
    "status": "PASS",
    "detail": ""
@@ -42,15 +42,15 @@
    "feed": "NP live hourly (AP + held)",
    "cadence": "hourly",
    "last": "2026-12-11T02:33Z",
-   "age_h": 104.6,
+   "age_h": 128.5,
    "status": "STALE",
    "detail": ""
   },
   {
    "feed": "ESS audit",
    "cadence": "daily",
-   "last": "2026-12-15T08:40Z",
-   "age_h": 2.4,
+   "last": "2026-12-16T08:35Z",
+   "age_h": 2.5,
    "status": "PASS",
    "detail": ""
   },
@@ -65,7 +65,7 @@
   {
    "feed": "Plaid balances (net position)",
    "cadence": "~4-6h",
-   "last": "2026-12-15T10:07:12",
+   "last": "2026-12-16T10:06:05",
    "age_h": 1.0,
    "status": "PASS",
    "detail": ""
@@ -73,15 +73,15 @@
   {
    "feed": "held-funds >20% self-check",
    "cadence": "every AP refresh",
-   "last": "2026-12-15T08:10Z",
+   "last": "2026-12-16T08:09Z",
    "age_h": 2.9,
    "status": "PASS",
-   "detail": "held.net $492,357.13 published normally"
+   "detail": "held.net $527,603.88 published normally"
   },
   {
    "feed": "SPR EDI watchdog",
    "cadence": "daily",
-   "last": "2026-12-15T08:15Z",
+   "last": "2026-12-16T08:10Z",
    "age_h": 2.9,
    "status": "PASS",
    "detail": "ftp through None / imported 2026-10-16"
@@ -89,29 +89,29 @@
  ],
  "count_deltas_vs_prior_run": {
   "spapi_orders": {
-   "now": 58915,
-   "prior": 58263,
-   "delta": 652
+   "now": 59579,
+   "prior": 58915,
+   "delta": 664
   },
   "spapi_order_items": {
-   "now": 65036,
-   "prior": 64309,
-   "delta": 727
+   "now": 65737,
+   "prior": 65036,
+   "delta": 701
   },
   "spapi_financial_events": {
-   "now": 830826,
-   "prior": 823460,
-   "delta": 7366
+   "now": 843192,
+   "prior": 830826,
+   "delta": 12366
   },
   "spapi_settlement_lines": {
    "now": 170986,
-   "prior": 156019,
-   "delta": 14967
+   "prior": 170986,
+   "delta": 0
   },
   "spapi_deferred_transactions": {
-   "now": 10594,
-   "prior": 10102,
-   "delta": 492
+   "now": 10566,
+   "prior": 10594,
+   "delta": -28
   },
   "vendor_invoice_list": {
    "now": 90445,
@@ -130,37 +130,57 @@
   }
  },
  "warehouse": {
-  "asof": "2026-12-15T11:06Z",
+  "asof": "2026-12-16T11:04Z",
   "watermarks": [
    {
     "source": "fba_stranded",
-    "watermark": "2026-12-15T08:41:09.968565+00:00",
-    "updated_at": "2026-12-15T08:41:09.984888+00:00"
+    "watermark": "2026-12-16T08:41:14.649054+00:00",
+    "updated_at": "2026-12-16T08:41:14.670505+00:00"
+   },
+   {
+    "source": "fba_inventory",
+    "watermark": "2026-12-16T09:22:11.362294+00:00",
+    "updated_at": "2026-12-16T09:22:14.517183+00:00"
+   },
+   {
+    "source": "fba_live",
+    "watermark": "2026-12-16T09:22:14.626686+00:00",
+    "updated_at": "2026-12-16T09:26:21.856622+00:00"
    },
    {
     "source": "fba_planning",
-    "watermark": "2026-12-15T04:45:30+00:00",
-    "updated_at": "2026-12-15T09:40:08.477157+00:00"
+    "watermark": "2026-12-16T04:45:32+00:00",
+    "updated_at": "2026-12-16T09:26:22.71224+00:00"
    },
    {
     "source": "fba_restock",
-    "watermark": "2026-12-15T04:46:14+00:00",
-    "updated_at": "2026-12-15T09:41:38.165932+00:00"
-   },
-   {
-    "source": "fba_returns",
-    "watermark": "2026-12-15T06:31:44.297333+00:00",
-    "updated_at": "2026-12-15T06:32:10.861232+00:00"
-   },
-   {
-    "source": "fba_reimbursements",
-    "watermark": "2026-12-15T06:32:10.869431+00:00",
-    "updated_at": "2026-12-15T06:33:40.949123+00:00"
+    "watermark": "2026-12-16T04:46:18+00:00",
+    "updated_at": "2026-12-16T09:26:23.514219+00:00"
    },
    {
     "source": "fba_fees",
-    "watermark": "2026-12-15T09:41:43.0809+00:00",
-    "updated_at": "2026-12-15T09:46:46.048964+00:00"
+    "watermark": "2026-12-16T09:26:25.553583+00:00",
+    "updated_at": "2026-12-16T09:31:24.481738+00:00"
+   },
+   {
+    "source": "fba_returns",
+    "watermark": "2026-12-16T06:31:25.78331+00:00",
+    "updated_at": "2026-12-16T06:32:13.088447+00:00"
+   },
+   {
+    "source": "fba_reimbursements",
+    "watermark": "2026-12-16T06:32:13.099584+00:00",
+    "updated_at": "2026-12-16T06:33:43.190385+00:00"
+   },
+   {
+    "source": "orders",
+    "watermark": "2026-12-16T09:57:44+00:00",
+    "updated_at": "2026-12-16T10:00:47.81904+00:00"
+   },
+   {
+    "source": "order_items",
+    "watermark": "2026-12-16T10:00:49.144642+00:00",
+    "updated_at": "2026-12-16T10:01:30.333693+00:00"
    },
    {
     "source": "afn_order_items_backfill",
@@ -168,59 +188,39 @@
     "updated_at": "2026-11-08T08:10:29.544161+00:00"
    },
    {
-    "source": "orders",
-    "watermark": "2026-12-15T09:57:42+00:00",
-    "updated_at": "2026-12-15T10:00:45.72199+00:00"
-   },
-   {
-    "source": "order_items",
-    "watermark": "2026-12-15T10:00:47.264353+00:00",
-    "updated_at": "2026-12-15T10:01:28.26039+00:00"
-   },
-   {
     "source": "financial_events",
-    "watermark": "2026-12-15T10:01:31.182304+00:00",
-    "updated_at": "2026-12-15T10:01:33.590797+00:00"
-   },
-   {
-    "source": "deferred",
-    "watermark": "2026-12-15T10:06:09.88665+00:00",
-    "updated_at": "2026-12-15T10:10:45.509336+00:00"
+    "watermark": "2026-12-16T10:01:32.403828+00:00",
+    "updated_at": "2026-12-16T10:01:34.58169+00:00"
    },
    {
     "source": "fba_buybox",
-    "watermark": "2026-12-15T09:46:47.296222+00:00",
-    "updated_at": "2026-12-15T10:21:09.900388+00:00"
+    "watermark": "2026-12-16T09:31:25.864952+00:00",
+    "updated_at": "2026-12-16T10:11:07.740374+00:00"
    },
    {
-    "source": "orders_intake",
-    "watermark": "2026-12-15T10:58:42+00:00",
-    "updated_at": "2026-12-15T11:01:42.066279+00:00"
-   },
-   {
-    "source": "orders_fees_refresh",
-    "watermark": "2026-12-15T11:03:52.365509+00:00",
-    "updated_at": "2026-12-15T11:03:52.365509+00:00"
-   },
-   {
-    "source": "fba_inventory",
-    "watermark": "2026-12-15T00:50:38+00:00",
-    "updated_at": "2026-12-15T04:40:58.857375+00:00"
-   },
-   {
-    "source": "fba_live",
-    "watermark": "2026-12-15T04:40:58.995323+00:00",
-    "updated_at": "2026-12-15T04:45:05.886354+00:00"
+    "source": "deferred",
+    "watermark": "2026-12-16T10:06:13.006447+00:00",
+    "updated_at": "2026-12-16T10:11:13.162196+00:00"
    },
    {
     "source": "settlements",
-    "watermark": "2026-12-15T08:00:39.470867+00:00",
-    "updated_at": "2026-12-15T08:01:21.505085+00:00"
+    "watermark": "2026-12-16T08:00:44.395972+00:00",
+    "updated_at": "2026-12-16T08:00:44.738164+00:00"
+   },
+   {
+    "source": "orders_intake",
+    "watermark": "2026-12-16T10:58:46+00:00",
+    "updated_at": "2026-12-16T11:01:46.796353+00:00"
+   },
+   {
+    "source": "orders_fees_refresh",
+    "watermark": "2026-12-16T11:03:46.846959+00:00",
+    "updated_at": "2026-12-16T11:03:46.846959+00:00"
    },
    {
     "source": "returns",
-    "watermark": "2026-12-15T08:01:21.541145+00:00",
-    "updated_at": "2026-12-15T08:02:04.847724+00:00"
+    "watermark": "2026-12-16T08:00:44.759229+00:00",
+    "updated_at": "2026-12-16T08:01:45.953803+00:00"
    },
    {
     "source": "payload_costs",
@@ -229,18 +229,18 @@
    }
   ],
   "counts": {
-   "spapi_orders": 58915,
-   "spapi_order_items": 65036,
-   "spapi_financial_events": 830826,
+   "spapi_orders": 59579,
+   "spapi_order_items": 65737,
+   "spapi_financial_events": 843192,
    "spapi_settlement_lines": 170986,
-   "spapi_deferred_transactions": 10594,
+   "spapi_deferred_transactions": 10566,
    "vendor_invoice_list": 90445,
    "vendor_credit_list": 7086,
    "isg_cost_file": 56471
   },
   "fresh": {
-   "fev_max_posted": "2026-12-15T09:58Z",
-   "deferred_max_posted": "2026-12-15T09:53Z",
+   "fev_max_posted": "2026-12-16T09:58Z",
+   "deferred_max_posted": "2026-12-16T09:52Z",
    "invoice_max_date": "2026-10-16"
   }
  }
