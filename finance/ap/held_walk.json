@@ -1,20 +1,20 @@
 {
- "asof": "2027-01-01T08:08Z",
- "net": null,
- "suspect": true,
- "alert": "SUSPECT: held.net moved -20.6% day-over-day (prev 379145.20 -> new 300904.16); publish suppressed pending review",
+ "asof": "2027-01-01T14:06Z",
+ "net": 300415.92,
+ "suspect": false,
+ "alert": null,
  "walk": {
-  "released_net": 2988.86,
-  "released_orders": 59,
-  "postsettle_net": 0.0,
-  "refunds_pending": -26.56,
+  "released_net": 11589.31,
+  "released_orders": 259,
+  "postsettle_net": 234.78,
+  "refunds_pending": -425.85,
   "account_events": 0.0,
-  "deferred_net": 297941.86,
-  "deferred_txns": 4545,
-  "deferred_orders": 4500,
-  "deferred_snapshot": "2027-01-01T07:06Z",
+  "deferred_net": 289017.68,
+  "deferred_txns": 4340,
+  "deferred_orders": 4299,
+  "deferred_snapshot": "2027-01-01T13:06Z",
   "last_settlement_end": "2027-01-01",
-  "fev_through": "2027-01-01T07:59Z"
+  "fev_through": "2027-01-01T13:55Z"
  },
  "validated": {
   "at": "2026-06-12T02:15Z",
